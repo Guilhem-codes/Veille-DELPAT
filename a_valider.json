@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-01",
+ "mise_a_jour": "2026-12-02",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -944,6 +944,353 @@
    "lien": "https://www.suaralandak.co.id/en/fire-engulfs-chalk-hotel-brisbane",
    "autres_liens": [],
    "ajoute_le": "2026-12-01",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Demande de suspension de la Russie de l'UNESCO par la commission de la Rada pour destruction du patrimoine ukrainien",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Kiev, Ukraine",
+   "lat": 50.4501,
+   "lng": 30.5234,
+   "resume": "La commission de la Rada (parlement ukrainien) demande la suspension de la Russie de l'UNESCO. Cette demande intervient en raison de la destruction continue du patrimoine culturel ukrainien suite à l'invasion.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "pragmatika.media",
+   "lien": "https://pragmatika.media/en/news/komitet-rady-zaklykav-pryzupynyty-chlenstvo-rosii-v-iunesko-cherez-znyshchennia-ukrainskoi-spadshchyny/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendies criminels présumés dans deux mosquées au Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées au Texas ont été endommagées par des incendies, provoquant des appels à enquêter sur des crimes de haine. Une récompense de 10 000 dollars a été offerte pour identifier les responsables.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NBC News",
+   "lien": "https://www.nbcnews.com/news/us-news/two-texas-mosques-are-damaged-fires-leading-calls-hate-crime-investiga-rcna612283",
+   "autres_liens": [
+    {
+     "media": "Reuters",
+     "lien": "https://www.reuters.com/world/us/fires-damage-two-mosques-texas-sparking-calls-investigation-2026-12-02/"
+    },
+    {
+     "media": "TodayPress.tv",
+     "lien": "https://todaypress.tv/en/world/two-mosques-destroyed-by-fire-10000-reward-offered-to-identify-those-responsible"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Incendie du bâtiment historique Webster à North Omaha",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "North Omaha, États-Unis",
+   "lat": 41.2917,
+   "lng": -95.9567,
+   "resume": "Un incendie a endommagé le bâtiment historique Webster situé à North Omaha. Les circonstances exactes du sinistre ne sont pas immédiatement détaillées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "WOWT",
+   "lien": "https://www.wowt.com/2026/12/01/fire-damages-historic-webster-building-north-omaha/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Attaque et incendie d'églises et d'un monastère en Cisjordanie",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Taybeh, Cisjordanie",
+   "lat": 31.9442,
+   "lng": 35.3197,
+   "resume": "Des colons israéliens ont incendié des églises et attaqué un monastère lors de violences en Cisjordanie, notamment à Taybeh. À la suite de ces dégradations, le curé de l'église Saint-Georges a exprimé sa résilience au sein de l'édifice touché.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NBC News",
+   "lien": "https://www.nbcnews.com/world/israel/israel-settlers-attack-churches-west-bank-taybeh-monastery-aboud-rcna612145",
+   "autres_liens": [
+    {
+     "media": "Libnanews",
+     "lien": "https://libnanews.com/a-taybeh-le-cure-de-saint-georges-chante-dans-son-eglise-incendiee/"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Vol de 15 statues de Bouddha au musée du monastère de Ramu",
+   "cat": "pillage",
+   "impact": 3,
+   "lieu": "Ramu, Bangladesh",
+   "lat": 21.465,
+   "lng": 92.1014,
+   "resume": "Quinze anciennes statues de Bouddha ont été dérobées dans le musée du monastère bouddhiste de Ramu. Les autorités locales enquêtent sur ce vol d'œuvres patrimoniales.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "United News of Bangladesh",
+   "lien": "https://unb.com.bd/category/Bangladesh/15-ancient-buddha-statues-stolen-from-museum-at-ramu-buddhist-monastery/201784",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Intrusion de coureurs sur un site patrimonial ancien au Chili",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Chili",
+   "lat": null,
+   "lng": null,
+   "resume": "Une vive indignation a été suscitée après que des coureurs ont transgressé les interdictions en s'introduisant sur un site patrimonial ancien au Chili, provoquant des risques de dégradation.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "SBS 뉴스",
+   "lien": "https://news.sbs.co.kr/english/article.do?news_id=N1008873292",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Taybeh : église incendiée par des colons en Cisjordanie",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Taybeh, Cisjordanie, Territoires palestiniens",
+   "lat": 31.9547,
+   "lng": 35.2869,
+   "resume": "Une église située dans le village chrétien palestinien de Taybeh, en Cisjordanie, a été incendiée par des colons israéliens pendant l'Avent. Des actes de vandalisme ont également été commis contre des édifices chrétiens dans la région.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Valeurs actuelles",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUpfS0s3U1lpTWZVNXVkWXdabFRpaUNUQlRWZ3ZMWmoyYUN2MERvU0dRbm5IcUppQU5NQUdIa1JtQW9qLWEzWUpKWUVCcVlRWmFKdzhraVhhcUlsc2tKSjBKTnQ1UnZablJSSGVfbk1nbml2di1uZ1dPSktXaFVTY2pCQWI5MHVhQ2c1dXVnV3NyQW9xTXlrOUt0dU5oeHNEWjZoSTJpSXlGS2s5?oc=5",
+   "autres_liens": [
+    {
+     "media": "International Christian Concern",
+     "lien": "https://persecution.org/2026/12/01/israeli-settlers-vandalize-churches-in-west-bank-during-advent/"
+    },
+    {
+     "media": "Boursorama",
+     "lien": "https://www.boursorama.com/actualite-economique/actualites-amp/une-eglise-dans-un-village-chretien-palestinien-incendiee-par-des-colons-israeliens-cce832dde0389e63cddb42c62ac63f49"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Texas : deux mosquées endommagées par des incendies",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées situées dans le sud du Texas ont été endommagées par des incendies nocturnes. Ces sinistres ont provoqué des appels de la part de la communauté à mener des enquêtes approfondies.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "MySA",
+   "lien": "https://www.mysanantonio.com/news/south-texas/article/edinburg-weslaco-mosque-fires-22558946.php",
+   "autres_liens": [
+    {
+     "media": "Red Lake Nation News",
+     "lien": "https://www.redlakenationnews.com/story/2026/12/02/news/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/144432.html"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendies de mosquées au Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des incendies ont détruit une mosquée au Texas et en ont endommagé une autre, suscitant des inquiétudes quant à des crimes haineux. Les faits se sont produits dans la région de Rio Grande Valley, notamment à Edinburg et Weslaco.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Roya News",
+   "lien": "https://en.royanews.tv/news/76746",
+   "autres_liens": [
+    {
+     "media": "WOAI",
+     "lien": "https://news4sanantonio.com/news/local/rio-grande-valley-mosques-damaged-by-fires-in-edinburg-and-weslaco"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Aide financière d'urgence pour l'église de Taybeh",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Taybeh, Cisjordanie",
+   "lat": 31.95,
+   "lng": 35.2833,
+   "resume": "À la suite d'une vive indignation et d'attaques menées par des colons contre des églises en Cisjordanie, Israël a annoncé l'attribution d'un million de NIS pour réparer l'église de Taybeh endommagée. Cette décision intervient alors que des responsables internationaux condamnent ces actes d'incendie volontaire.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "The Times of Israel",
+   "lien": "https://www.timesofisrael.com/amid-uproar-israel-to-give-nis-1m-to-repair-taybeh-church-damaged-by-settler-attack/",
+   "autres_liens": [
+    {
+     "media": "CBS News",
+     "lien": "https://www.cbsnews.com/news/west-bank-church-arson-attack-us-huckabee-condemns-israeli-terrorists/"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Démolition de l'église presbytérienne West-Park à New York",
+   "cat": "demolition",
+   "impact": 3,
+   "lieu": "New York, États-Unis",
+   "lat": 40.7833,
+   "lng": -73.975,
+   "resume": "L'église presbytérienne West-Park va être démolie après l'approbation d'une demande de détresse financière par la commission de conservation des monuments de New York (LPC).",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "6sqft",
+   "lien": "https://www.6sqft.com/west-park-presbyterian-church-to-be-demolished-after-lpc-approves-hardship-application/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Appel de l'Ukraine pour la responsabilisation de la Russie concernant le patrimoine",
+   "cat": "reaction",
+   "impact": 1,
+   "lieu": "Ukraine",
+   "lat": null,
+   "lng": null,
+   "resume": "L'Ukraine exhorte les organisations internationales à accroître la responsabilité de la Russie concernant la destruction de son patrimoine culturel à travers le pays.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Релігійно-інформаційна служба України",
+   "lien": "https://risu.ua/en/ukraine-urges-international-organizations-to-hold-russia-more-accountable-for-destroying-the-countrys-cultural-heritage_n168071",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": true,
+   "titre": "Columbus : incendie d'un bâtiment historique",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Columbus, États-Unis",
+   "lat": 39.9612,
+   "lng": -82.9988,
+   "resume": "Un bâtiment historique situé à Columbus a été touché par un incendie et fait l'objet de projets de restauration. L'article ne précise pas la date exacte du sinistre.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Yahoo",
+   "lien": "https://www.yahoo.com/news/videos/fire-historic-columbus-building-set-220707807.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-11-29",
+   "date_incertaine": true,
+   "titre": "Démolition de boutiques historiques",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Nouvelle-Zélande",
+   "lat": null,
+   "lng": null,
+   "resume": "Des boutiques historiques font l'objet d'une démolition. L'article est très succinct et ne fournit pas de localisation précise ni de détails sur les structures exactes.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "SunLive",
+   "lien": "https://www.sunlive.co.nz/news/387553-historic-shops-under-demolition--.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Cisjordanie : incendie de églises par des extrémistes",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Cisjordanie",
+   "lat": null,
+   "lng": null,
+   "resume": "Des extrémistes israéliens ont incendié des églises en Cisjordanie. Cet acte a provoqué la condamnation de l'émissaire américain qui a qualifié ces agissements d'actes répugnants.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "BBC",
+   "lien": "https://www.bbc.com/news/articles/cmn907005893o",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Texas : incendie de deux mosquées",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées situées au Texas ont été endommagées par des incendies. Ces sinistres ont entraîné des appels à mener des investigations pour déterminer les causes de ces feux.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "ARN News Centre",
+   "lien": "https://www.arnnewscentre.ae/news/international/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation/",
+   "autres_liens": [
+    {
+     "media": "Internazionale",
+     "lien": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/fires-damage-two-mosques-in-texas-sparking-calls-for-investigation"
+    }
+   ],
+   "ajoute_le": "2026-12-02",
    "statut": "à vérifier"
   }
  ]
