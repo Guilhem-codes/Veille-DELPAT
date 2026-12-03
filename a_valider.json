@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-02",
+ "mise_a_jour": "2026-12-03",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -1291,6 +1291,356 @@
     }
    ],
    "ajoute_le": "2026-12-02",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendies de deux mosquées dans la vallée du Rio Grande, Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Vallée du Rio Grande, Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des enquêteurs fédéraux enquêtent sur des incendies survenus dans deux mosquées de la vallée du Rio Grande. La communauté musulmane a entamé les travaux de reconstruction, tandis qu'une récompense de 20 000 dollars a été offerte pour faire avancer l'enquête.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Houston Public Media",
+   "lien": "https://www.houstonpublicmedia.org/articles/news/2026/12/02/568295/federal-investigators-probe-fires-at-two-rio-grande-valley-mosques-as-muslim-community-begins-rebuilding/?amp=1",
+   "autres_liens": [
+    {
+     "media": "ABC News - Breaking News, Latest News and Videos",
+     "lien": "https://abcnews.com/US/wireStory/fires-2-texas-mosques-prompt-investigation-20000-reward-138616569"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendie au Murchison Building à Wilmington",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Wilmington, États-Unis",
+   "lat": 34.2104,
+   "lng": -77.9572,
+   "resume": "Un incendie a été signalé dans le bâtiment historique du Murchison Building à Wilmington. La cause de cet incendie a été déterminée par la suite par les autorités locales.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Charlotte Observer",
+   "lien": "https://www.charlotteobserver.com/news/state/north-carolina/article318357636.html",
+   "autres_liens": [
+    {
+     "media": "Wilmington Star-News",
+     "lien": "https://www.starnewsonline.com/story/news/fire/2026/12/02/fire-at-murchison-building-in-wilmington-nc/93049231007/"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Demande de restauration de l'église incendiée de Taybeh, Cisjordanie",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Taybeh, Cisjordanie",
+   "lat": 31.95,
+   "lng": 35.3167,
+   "resume": "Suite à l'incendie de l'église de Taybeh en Cisjordanie, Mahmoud Abbas a demandé la restauration rapide de l'édifice religieux endommagé.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Libnanews",
+   "lien": "https://libnanews.com/cisjordanie-mahmoud-abbas-demande-la-restauration-de-leglise-incendiee-de-taybeh/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Bilan des attaques russes contre le patrimoine culturel en Ukraine",
+   "cat": "bilan",
+   "impact": 3,
+   "lieu": "Ukraine",
+   "lat": null,
+   "lng": null,
+   "resume": "Un nouveau bilan officiel indique que les attaques russes ont endommagé près de 5 000 sites culturels à travers l'Ukraine depuis le début du conflit.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Odessa Journal",
+   "lien": "https://odessa-journal.com/russian-aggression-damages-or-destroys-nearly-5000-cultural-sites-and-institutions-in-ukraine",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Suspension de la démolition de la propriété historique Forsythe Farm en Pennsylvanie",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "West Goshen, Pennsylvanie, États-Unis",
+   "lat": 39.9626,
+   "lng": -75.5924,
+   "resume": "L'association Save Forsythe Farm a respecté un délai judiciaire permettant de suspendre temporairement la démolition de cette propriété historique située à West Goshen.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "VISTA.Today",
+   "lien": "https://vista.today/2026/12/forsythe-farm-demolition-paused/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": true,
+   "titre": "Incendies dans deux mosquées au Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des incendies ont touché deux mosquées au Texas, entraînant une enquête et une augmentation de la récompense offerte pour obtenir des informations. Les autorités et des groupes de défense des droits civiques se mobilisent suite à ces sinistres.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "kagstv.com",
+   "lien": "https://www.kagstv.com/article/news/nation-world/texas-mosques-fires-investigation-reward/507-262fe9e5-355f-4086-80be-8b79555d830e",
+   "autres_liens": [
+    {
+     "media": "MySA",
+     "lien": "https://www.mysanantonio.com/news/local/article/south-texas-mosque-fires-reward-22560288.php"
+    },
+    {
+     "media": "KSAT",
+     "lien": "https://www.ksat.com/news/local/2026/12/02/fires-at-two-rio-grande-valley-mosques-under-investigation-civil-rights-group-offers-10k-reward/"
+    },
+    {
+     "media": "KHOU",
+     "lien": "https://www.khou.com/article/news/local/texas/texas-mosque-fires-rio-grande-valley-reward/285-f9645a21-e6b2-4d60-8a78-cee985e250f0"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "Vandalisme du bassin réfléchissant du Lincoln Memorial",
+   "cat": "demolition",
+   "impact": 1,
+   "lieu": "Washington, États-Unis",
+   "lat": 38.8893,
+   "lng": -77.0502,
+   "resume": "Un ancien céiste olympique a plaidé non coupable suite à des actes de vandalisme commis sur le bassin réfléchissant du Lincoln Memorial. L'affaire fait l'objet d'une procédure judiciaire.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "WBFF",
+   "lien": "https://foxbaltimore.com/news/local/gallery/olympic-canoeist-lincoln-memorial-reflecting-pool-washington-dc-bethesda-vandalism?photo=2",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "Incendie du manoir historique Burrage à Redlands",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Redlands, États-Unis",
+   "lat": 34.0556,
+   "lng": -117.1825,
+   "resume": "Un incendie a endommagé le manoir historique Burrage situé à Redlands en Californie. Les détails sur l'étendue exacte des dégâts matériels restent à préciser.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Community Forward Redlands",
+   "lien": "https://www.communityforwardredlands.com/fire-historic-burrage-mansion-redlands/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "Vol de statues anciennes au monastère bouddhiste de Ramu",
+   "cat": "pillage",
+   "impact": 3,
+   "lieu": "Ramu, Bangladesh",
+   "lat": 21.4687,
+   "lng": 92.1009,
+   "resume": "Quinze statues anciennes de Bouddha ont été volées dans le musée du monastère bouddhiste de Ramu. Une enquête a été ouverte pour retrouver ces objets patrimoniaux.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Views Bangladesh",
+   "lien": "https://viewsbangladesh.com/15-ancient-buddha-statues-stolen-from-museum-at-ramu-buddhist-monastery/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": true,
+   "titre": "Démolition signalée du manoir Zamora à Quiapo",
+   "cat": "demolition",
+   "impact": 3,
+   "lieu": "Quiapo, Manille, Philippines",
+   "lat": 14.6019,
+   "lng": 120.9842,
+   "resume": "Des défenseurs du patrimoine ont exprimé leur vive inquiétude suite à la démolition signalée du manoir Zamora situé dans le district de Quiapo. Cet événement relance les alertes sur la protection du patrimoine bâti historique.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "radar.ph",
+   "lien": "https://radar.ph/heritage-advocates-alarmed-over-reported-demolition-of-zamora-mansion-in-quiapo/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendies criminels présumés dans deux mosquées au Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées situées au Texas ont été endommagées par des incendies, déclenchant des enquêtes pour incendie volontaire et des appels à enquêter sur des crimes de haine. Les autorités locales examinent les circonstances de ces sinistres survenus dans ces lieux de culte.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "People.com",
+   "lien": "https://people.com/fires-at-2-texas-mosques-prompt-calls-for-hate-crime-investigations-12295657",
+   "autres_liens": [
+    {
+     "media": "USA Today",
+     "lien": "https://www.usatoday.com/story/news/crime/2026/12/02/reward-texas-mosque-fires-cair/93048107007/"
+    },
+    {
+     "media": "Anadolu Ajansı",
+     "lien": "https://www.aa.com.tr/en/americas/2-texas-mosques-damaged-by-fires-in-suspected-arson-attacks/4145087"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendie au bâtiment historique Murchison à Wilmington",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Wilmington, États-Unis",
+   "lat": 34.2104,
+   "lng": -77.9472,
+   "resume": "Un incendie a été signalé dans le bâtiment historique Murchison situé à Wilmington. Les secours sont intervenus pour maîtriser les flammes dans cet édifice patrimonial.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "McDowell News",
+   "lien": "https://mcdowellnews.com/news/state-regional/north-carolina/article_a7632a0a-65c7-5ed0-932c-0159ac9a17a8.html",
+   "autres_liens": [
+    {
+     "media": "Hickory Daily Record",
+     "lien": "https://hickoryrecord.com/news/state-regional/north-carolina/article_eb0fee4d-7a1c-5cb7-bac1-991a242bdea9.html"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Pillage d'un ancien tumulus funéraire au Kazakhstan",
+   "cat": "pillage",
+   "impact": 2,
+   "lieu": "Kazakhstan",
+   "lat": null,
+   "lng": null,
+   "resume": "Des pillages anciens ont creusé une fosse de dix pieds dans un tumulus funéraire au Kazakhstan. Malgré cela, les archéologues ont réussi à découvrir un petit ours en or vieux d'environ 2 300 ans.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Futura, le média qui explore le monde",
+   "lien": "https://www.futura-sciences.com/en/ancient-looters-dug-a-10-foot-pit-into-a-burial-mound-in-kazakhstan-archaeologists-still-found-a-small-gold-bear-about-2300-years-old_903615/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Démolition autorisée pour une église historique endommagée à Grand Rapids",
+   "cat": "demolition",
+   "impact": 3,
+   "lieu": "Grand Rapids, États-Unis",
+   "lat": 42.9634,
+   "lng": -85.6681,
+   "resume": "La démolition a été approuvée pour une église historique de Grand Rapids qui avait été précédemment endommagée par un incendie. Cette décision est qualifiée d'immense perte pour le patrimoine local.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "MLive.com",
+   "lien": "https://www.mlive.com/news/grand-rapids/2026/12/an-enormous-loss-demolition-okd-for-historic-grand-rapids-church-damaged-by-fire.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-01",
+   "date_incertaine": false,
+   "titre": "Attaques et incendies d'églises par des colons en Cisjordanie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Cisjordanie",
+   "lat": null,
+   "lng": null,
+   "resume": "Des colons israéliens ont vandalisé et incendié des églises ainsi qu'un monastère dans des villages de Cisjordanie, notamment à Taybeh et près de Ramallah. Le Patriarcat latin de Jérusalem a vigoureusement condamné ces actes, les qualifiant de partie intégrante d'un schéma plus large de violence contre les communautés palestiniennes.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "France 24",
+   "lien": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+   "autres_liens": [
+    {
+     "media": "www.horizons.dz",
+     "lien": "https://www.horizons.dz/2026/12/des-colons-incendient-deux-eglises-a-ramallah/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/deutschewellenews/videos/israeli-settlers-set-fire-to-a-church-in-the-palestinian-village-of-taybeh-and-a/3638343946343736/"
+    }
+   ],
+   "ajoute_le": "2026-12-03",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-02",
+   "date_incertaine": false,
+   "titre": "Incendies d'une mosquée et dégradation d'une autre au Texas",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des incendies ont détruit une mosquée au Texas et en ont endommagé une autre. Le Conseil des relations américano-islamiques (CAIR) demande une enquête pour crime de haine.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Mezha.net",
+   "lien": "https://mezha.net/eng/news/mezha-514490796f0708bb15a97fd9_fires_destroy_texas/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-03",
    "statut": "à vérifier"
   }
  ]
