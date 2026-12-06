@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-05",
+ "mise_a_jour": "2026-12-06",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -2197,6 +2197,205 @@
    "lien": "https://english.hindusthansamachar.in/Encyc/2026/12/4/Mahatma-Gandhi-Statue-Vandalis.php",
    "autres_liens": [],
    "ajoute_le": "2026-12-05",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-03",
+   "date_incertaine": false,
+   "titre": "Rudabánya - Incendie de la bibliothèque et destruction de manuscrits",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Rudabánya, Hongrie",
+   "lat": 48.2667,
+   "lng": 20.6333,
+   "resume": "Un incendie criminel a touché la bibliothèque de Rudabánya, détruisant des manuscrits rares de Gvadányi József. Les dégâts matériels sont estimés à 200 millions de forints.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "懂球帝",
+   "lien": "https://m.dongqiudi.com/en/news/317975",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Leadville - Incendie d'un saloon historique",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Leadville, États-Unis",
+   "lat": 39.2508,
+   "lng": -106.2925,
+   "resume": "Un saloon historique vieux de près de 150 ans, le Pastime Saloon, a été détruit par un incendie. Une collecte de fonds a été ouverte pour aider l'équipe touchée par ce sinistre.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Denver7",
+   "lien": "https://www.denver7.com/news/local-news/historic-leadville-saloon-that-stood-for-nearly-150-years-destroyed-in-fire-as-community-rallies-to-help",
+   "autres_liens": [
+    {
+     "media": "Ark Valley Voice",
+     "lien": "https://arkvalleyvoice.com/historic-pastime-saloon-lost-to-fire-fundraiser-opens-for-the-pastime-team/"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Texas - Incendies dans deux mosquées",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des incendies se sont déclarés dans deux mosquées au Texas, entraînant l'ouverture d'une enquête officielle. Une récompense de 20 000 dollars a été proposée pour faire avancer les investigations.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Scripps News",
+   "lien": "https://www.scrippsnews.com/us-news/fires-at-2-texas-mosques-prompt-investigation-and-20-000-reward",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Incendie d'une église historique au Manitoba par la municipalité",
+   "cat": "demolition",
+   "impact": 3,
+   "lieu": "Manitoba, Canada",
+   "lat": null,
+   "lng": null,
+   "resume": "Une municipalité du Manitoba a fait brûler une église historique, aperçue dans un film de Russell Crowe, en raison de préoccupations liées à la responsabilité civile. Cet acte de destruction volontaire soulève des questions sur la préservation du patrimoine bâti local.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "CBC",
+   "lien": "https://www.cbc.ca/news/canada/manitoba/berbank-church-burned-liability-concerns-9.7447391",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Restitution par l'Allemagne de trésors archéologiques pillés par les nazis à la Grèce",
+   "cat": "reaction",
+   "impact": 3,
+   "lieu": "Allemagne / Grèce",
+   "lat": null,
+   "lng": null,
+   "resume": "L'Allemagne restitue à la Grèce des milliers de trouvailles archéologiques préhistoriques qui avaient été pillées par les nazis il y a 85 ans. Cette restitution marque une étape importante dans le retour d'œuvres et d'artefacts déplacés pendant la Seconde Guerre mondiale.",
+   "incomplet": false,
+   "src": "B",
+   "info": "2",
+   "media": "The Times of Israel",
+   "lien": "https://www.timesofisrael.com/liveblog_entry/germany-returns-to-greece-nazi-looted-prehistoric-finds/",
+   "autres_liens": [
+    {
+     "media": "Entrevue.fr",
+     "lien": "https://entrevue.fr/en/culture/pilles-par-les-nazis-il-y-a-85-ans-des-milliers-de-tresors-archeologiques/"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-05",
+   "date_incertaine": false,
+   "titre": "Incendie du salon historique Pastime Saloon",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Leadville, États-Unis",
+   "lat": 39.2508,
+   "lng": -106.2925,
+   "resume": "Le bâtiment historique du Pastime Saloon a été touché par un incendie. Les services d'urgence sont intervenus pour maîtriser le sinistre qui a endommagé ce lieu patrimonial.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Leadville Herald",
+   "lien": "https://www.leadvilleherald.com/news/historic-pastime-saloon-catches-fire/article_3168ab83-8fcb-4f54-8032-b00433e14af0.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Attaques et incendies dans des mosquées aux États-Unis",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Des incendies ont détruit des mosquées au Texas, entraînant l'ouverture d'une enquête fédérale. Des attaques visant des mosquées ont également été signalées dans au moins trois États en l'espace de six jours, incluant du vandalisme et des dégradations.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Demokratis.co.id",
+   "lien": "https://demokratis.co.id/en/texas-mosque-fires-investigation",
+   "autres_liens": [
+    {
+     "media": "Truthout",
+     "lien": "https://truthout.org/articles/mosque-attacks-reported-across-at-least-3-states-over-past-week/"
+    },
+    {
+     "media": "6abc Philadelphia",
+     "lien": "https://6abc.com/post/mosques-fire-texas-officials-investigate-fires-al-khair-islamic-society-edinburg-rgv-center-weslaco/20113626/"
+    },
+    {
+     "media": "The Daily Wire",
+     "lien": "https://www.dailywire.com/news/police-find-dead-pigs-outside-mosque-a-day-after-discovering-burned-quran"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Texas : Incendies de deux mosquées",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées au Texas ont été détruites par des incendies. Une enquête fédérale est en cours pour déterminer l'origine de ces attaques.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Peradaban.id",
+   "lien": "https://peradaban.id/en/texas-mosque-fires-federal-investigation",
+   "autres_liens": [
+    {
+     "media": "SuaraGarut.ID",
+     "lien": "https://suaragarut.id/en/texas-mosque-fires-federal-investigation"
+    }
+   ],
+   "ajoute_le": "2026-12-06",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-04",
+   "date_incertaine": false,
+   "titre": "Leadville : Destruction par un incendie du bar historique Pastime Saloon",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Leadville, Colorado, États-Unis",
+   "lat": 39.2508,
+   "lng": -106.2925,
+   "resume": "Un incendie a entièrement détruit le Pastime Saloon, un bar historique situé dans la ville minière de Leadville dans le Colorado. Les habitants déplorent la perte d'une pièce emblématique du patrimoine local.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "CBS News",
+   "lien": "https://www.cbsnews.com/colorado/news/fire-pastime-saloon-leadville-historic-colorado-bar/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-06",
    "statut": "à vérifier"
   }
  ]
