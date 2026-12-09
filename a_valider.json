@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-08",
+ "mise_a_jour": "2026-12-09",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -2961,6 +2961,267 @@
     }
    ],
    "ajoute_le": "2026-12-08",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Fitchburg : incendie d'une église historique",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8023,
+   "resume": "Un incendie majeur de niveau quatre a détruit une église historique à Fitchburg, dans le Massachusetts. Les flammes ont ravagé le bâtiment et sa tour horloge endommagée fait craindre un risque d'effondrement sur la rue principale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NBC Boston",
+   "lien": "https://www.nbcboston.com/video/on-air/as-seen-on/massive-fire-destroys-historic-church-building-in-fitchburg/4061060/",
+   "autres_liens": [
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/Boston25News/posts/new-drone-video-shows-the-devastating-aftermath-of-a-four-alarm-fire-that-gutted/1664510872377239/"
+    },
+    {
+     "media": "WCVB",
+     "lien": "https://www.wcvb.com/article/massive-fire-at-a-fitchburg-church/74637712"
+    },
+    {
+     "media": "CBS News",
+     "lien": "https://www.cbsnews.com/boston/news/fitchburg-massachusetts-church-fire/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Albuquerque : incendie d'un bâtiment historique",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Albuquerque, États-Unis",
+   "lat": 35.0845,
+   "lng": -106.6511,
+   "resume": "Un bâtiment historique d'Albuquerque a été touché par un incendie, provoquant l'émoi et la réaction des riverains. Les détails précis sur l'ampleur des dégâts matériels restent à consolider.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "KRQE",
+   "lien": "https://www.krqe.com/news/albuquerque-metro/neighbors-react-after-historic-albuquerque-building-catches-fire/",
+   "autres_liens": [
+    {
+     "media": "KRQE",
+     "lien": "https://www.krqe.com/video/neighbors-react-after-historic-albuquerque-building-catches-fire/12444056/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Iran : aide d'urgence de l'UNESCO pour le patrimoine",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Iran",
+   "lat": null,
+   "lng": null,
+   "resume": "L'UNESCO a annoncé l'allocation d'une aide financière d'urgence de 180 000 dollars afin de protéger des sites du patrimoine culturel en Iran.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "ABNA English",
+   "lien": "https://en.abna24.com/news/1899421/UNESCO-allocates-180-000-in-emergency-aid-to-protect-Iran-s",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": true,
+   "titre": "Roumanie : découverte de couronnes funéraires dans une tombe grecque pillée",
+   "cat": "pillage",
+   "impact": 3,
+   "lieu": "Côte de la mer Noire, Roumanie",
+   "lat": null,
+   "lng": null,
+   "resume": "Trois couronnes funéraires dorées ont été découvertes dans une tombe grecque antique située sur la côte roumaine de la mer Noire, qui avait été préalablement pillée.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Archaeology News Online Magazine",
+   "lien": "https://archaeologymag.com/2026/12/funerary-wreaths-found-in-greek-tomb-in-romania/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "UNESCO : Aide d'urgence pour le patrimoine en Iran",
+   "cat": "reaction",
+   "impact": 1,
+   "lieu": "Iran",
+   "lat": null,
+   "lng": null,
+   "resume": "L'UNESCO a annoncé l'allocation d'une aide d'urgence de 180 000 dollars pour protéger et sauvegarder des sites du patrimoine culturel en Iran endommagés par la guerre.",
+   "incomplet": false,
+   "src": "A",
+   "info": "2",
+   "media": "Mehr News Agency",
+   "lien": "https://en.mehrnews.com/news/249987/UNESCO-allocates-emergency-aid-to-protect-Iran-heritage-sites",
+   "autres_liens": [
+    {
+     "media": "Ednews.net",
+     "lien": "https://ednews.net/en/unesco-allocates-180000-to-safeguard-irans-war-damaged-heritage-sites/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Fitchburg : Incendie de l'église historique Faith United Parish",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8022,
+   "resume": "Un violent incendie de quatre alarmes s'est déclaré pendant la nuit, endommageant l'église historique Faith United Parish située dans le centre-ville de Fitchburg. Les pompiers ont dû lutter contre les flammes.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "MassLive",
+   "lien": "https://www.masslive.com/news/2026/12/overnight-fire-damages-historic-faith-united-parish-church-in-downtown-fitchburg.html",
+   "autres_liens": [
+    {
+     "media": "WHDH",
+     "lien": "https://whdh.com/news/firefighters-battle-4-alarm-blaze-at-historic-fitchburg-church/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-07",
+   "date_incertaine": false,
+   "titre": "Taybeh : Messe dans l'église incendiée après des attaques de colons",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Taybeh, Cisjordanie",
+   "lat": 31.9519,
+   "lng": 35.2839,
+   "resume": "Des chrétiens de Cisjordanie ont assisté à une liturgie dans l'église de Taybeh qui a été endommagée par un incendie à la suite d'attaques menées par des colons quelques jours auparavant.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Greek City Times",
+   "lien": "https://greekcitytimes.com/2026/12/09/taybeh-church-liturgy-after-settler-attacks/",
+   "autres_liens": [
+    {
+     "media": "Charisma Magazine Online",
+     "lien": "https://mycharisma.com/news/taybeh-christians-attend-mass-at-fire-damaged-church-days-after-attack/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Fitchburg, incendie d'une église historique",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8023,
+   "resume": "Un important incendie de niveau quatre alarmes a détruit une église historique à Fitchburg tôt mardi matin. Les équipes de pompiers sont intervenues et les autorités craignent que la tour horloge endommagée ne s'effondre sur la rue principale.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "NBC Boston",
+   "lien": "https://www.nbcboston.com/news/local/fitchburg-church-fire-house-of-restoration/4060858/",
+   "autres_liens": [
+    {
+     "media": "Western Mass News",
+     "lien": "https://www.westernmassnews.com/2026/12/08/four-alarm-fire-reported-historic-massachusetts-church/"
+    },
+    {
+     "media": "Facebook",
+     "lien": "https://www.facebook.com/Boston25News/videos/new-drone-video-shows-the-devastating-aftermath-of-a-four-alarm-fire-that-gutted/1206245732064733/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Peacehaven, incendie criminel de la mosquée",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Peacehaven, Royaume-Uni",
+   "lat": 50.797,
+   "lng": -0.016,
+   "resume": "Deux hommes ont admis avoir mis le feu à la mosquée de Peacehaven avec l'intention de mettre des vies en danger. La justice a examiné cette affaire d'incendie volontaire ciblant un lieu de culte.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Argus",
+   "lien": "https://www.theargus.co.uk/news/26800738.pictured-two-men-admitted-setting-fire-peacehaven-mosque/",
+   "autres_liens": [
+    {
+     "media": "Yahoo News UK",
+     "lien": "https://uk.news.yahoo.com/men-admit-arson-intent-endanger-162159789.html"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "North Saanich, incendie d'une église historique",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "North Saanich, Canada",
+   "lat": 48.673,
+   "lng": -123.418,
+   "resume": "Les équipes de pompiers ont lutté contre un violent incendie qui s'est déclaré dans une église historique située à North Saanich.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Peninsula News Review",
+   "lien": "https://peninsulanewsreview.com/2026/12/08/fire-crews-tackle-blaze-at-north-saanich-church/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-09",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-08",
+   "date_incertaine": false,
+   "titre": "Incendie de l'église historique de Fitchburg",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5833,
+   "lng": -71.8022,
+   "resume": "Un violent incendie de niveau quatre a ravagé une église historique vieille de 130 située sur l'Upper Common à Fitchburg. Les flammes ont détruit une grande partie de ce bâtiment patrimonial local.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "News Link Live",
+   "lien": "https://newslinklive.com/2026/12/08/four-alarm-fire-tears-through-historic-church-in-fitchburg/",
+   "autres_liens": [
+    {
+     "media": "Worcester Telegram",
+     "lien": "https://www.telegram.com/story/news/fire/2026/12/08/fire-guts-historic-church-on-fitchburgs-upper-common/93141132007/"
+    }
+   ],
+   "ajoute_le": "2026-12-09",
    "statut": "à vérifier"
   }
  ]
