@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-10",
+ "mise_a_jour": "2026-12-11",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -3550,6 +3550,138 @@
    "lien": "https://www.independent.co.uk/news/science/archaeology/uk-statue-beauties-cyrene-libya-b3099767.html",
    "autres_liens": [],
    "ajoute_le": "2026-12-10",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Incendies criminels de deux mosquées au Texas",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Texas, États-Unis",
+   "lat": 31.9686,
+   "lng": -99.9018,
+   "resume": "Deux mosquées situées dans le sud du Texas ont été détruites par des incendies. Les responsables islamiques du nord du Texas dénoncent des crimes haineux ciblés.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "FOX 4 News Dallas-Fort Worth",
+   "lien": "https://www.fox4news.com/news/north-texas-islamic-leaders-decry-hate-crime-fires-destroyed-two-texas-mosques",
+   "autres_liens": [
+    {
+     "media": "ArabAmericanNews",
+     "lien": "https://arabamericannews.com/2026/12/11/detroits-launchgood-raises-1-33-million-to-rebuild-two-texas-mosques-after-fires/"
+    },
+    {
+     "media": "WFAA",
+     "lien": "https://www.wfaa.com/video/news/local/texas/two-mosque-fires-in-south-texas-islamic-association-of-north-texas-says-they-were-targeted/287-2a41308e-0ed6-4b34-a43a-aa6aacdb4069"
+    },
+    {
+     "media": "Dallas News",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2I2NkNzQjkzRUszU2dqNG5CX25wWng3VzhEZTJtZGJBdVFGR1Z6STFhVnZsQ3FqY2xPTGE4a2hPb1Rud1pnS2k2MnA5RlJuMDBRNlNON2NXQTNka1VScUJNV3cyTC1jYnF3T2lIRGo4WnRoUlo5Q18zNDZzZm5YRUN1Y3QtZVoyUkxJVUJwOVItcUNwSmdFblI1SEdZUzc3Y0Q2azZBZF9IcDktaFBN?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Incendie d'une église et instabilité du clocher à Fitchburg",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8023,
+   "resume": "Une rue de Fitchburg est restée fermée à la suite d'un important incendie de quatre alarmes dans une église. Les équipes évaluent les flèches instables du clocher et l'enquête sur la cause est en cours.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Facebook",
+   "lien": "https://www.facebook.com/Boston25News/videos/fitchburg-church-fire-main-street-closed-as-spires-face-collapse-risk/1514769350523640/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-10",
+   "date_incertaine": false,
+   "titre": "Classement de maisons du 7 octobre en sites historiques en Israël",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Israël",
+   "lat": 31.0461,
+   "lng": 34.8516,
+   "resume": "Des maisons touchées lors des événements du 7 octobre ont été déclarées sites historiques par le ministre sortant du Patrimoine afin d'empêcher leur démolition.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Ynetnews",
+   "lien": "https://www.ynetnews.com/article/ryyk007dx7e",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Restitution d'une tête de statue romaine à la Libye",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Cyrène, Libye",
+   "lat": 32.8989,
+   "lng": 21.855,
+   "resume": "Une tête de statue volée datant de l'époque romaine doit être restituée à la Libye, ce qui devrait valoriser le site archéologique de Cyrène.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Arab Weekly",
+   "lien": "https://thearabweekly.com/return-stolen-roman-era-statue-head-libya-likely-enhance-cyrene-site",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Incendie de l'église historique de Fitchburg",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8023,
+   "resume": "Une église historique de Fitchburg a été détruite par un violent incendie. Les autorités estiment que le feu n'a pas été déclenché intentionnellement.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "CBS News",
+   "lien": "https://www.cbsnews.com/boston/video/historic-fitchburg-church-destroyed-in-massive-fire/",
+   "autres_liens": [
+    {
+     "media": "WHDH",
+     "lien": "https://whdh.com/news/fire-officials-believe-historic-church-fire-in-fitchburg-wasnt-set-intentionally/"
+    }
+   ],
+   "ajoute_le": "2026-12-11",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-09",
+   "date_incertaine": false,
+   "titre": "Restitution d'une tête de statue romaine à la Libye par la Grande-Bretagne",
+   "cat": "reaction",
+   "impact": 2,
+   "lieu": "Libye / Grande-Bretagne",
+   "lat": null,
+   "lng": null,
+   "resume": "Une tête de statue volée datant de l'époque romaine a été officiellement restituée à la Libye par la Grande-Bretagne.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Face2Face Africa",
+   "lien": "https://face2faceafrica.com/article/stolen-roman-era-statue-head-returned-to-libya-by-britain",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-11",
    "statut": "à vérifier"
   }
  ]
