@@ -3225,30 +3225,6 @@
    "statut": "à vérifier"
   },
   {
-   "date": "2026-12-10",
-   "date_incertaine": false,
-   "titre": "Restitution d'une sculpture pillée du Cambodge par un musée américain",
-   "cat": "reaction",
-   "impact": 3,
-   "lieu": "États-Unis, Cambodge",
-   "lat": null,
-   "lng": null,
-   "resume": "Les autorités américaines et un musée des États-Unis ont remis une sculpture cambodgienne pillée. Cette œuvre ancienne, provenant d'un site archéologique, a fait l'objet d'une restitution officielle.",
-   "incomplet": false,
-   "src": "C",
-   "info": "2",
-   "media": "The Straits Times",
-   "lien": "https://www.straitstimes.com/world/united-states/us-museum-hands-over-looted-cambodian-sculpture-authorities",
-   "autres_liens": [
-    {
-     "media": "Department of Justice (.gov)",
-     "lien": "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-recovery-12th-13th-century-bronze-sculpture-looted-cambodian"
-    }
-   ],
-   "ajoute_le": "2026-12-10",
-   "statut": "rejete"
-  },
-  {
    "date": "2026-12-09",
    "date_incertaine": false,
    "titre": "Kropyvnytskyi - Dommages au musée ethnographique Baba Yelka",
