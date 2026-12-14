@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-13",
+ "mise_a_jour": "2026-12-14",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -4303,6 +4303,243 @@
    "lien": "https://flipit.money/flips/british-family-returns-2000-year-old-statue-head-found-to-be-stolen-from-libya",
    "autres_liens": [],
    "ajoute_le": "2026-12-13",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Derry : Mémorial républicain vandalisé par des tags",
+   "cat": "demolition",
+   "impact": 1,
+   "lieu": "Derry, Royaume-Uni",
+   "lat": 54.9972,
+   "lng": -7.3086,
+   "resume": "Un mémorial républicain situé à Derry a été la cible d'une attaque par des graffitis. Cet acte de vandalisme a endommagé le monument.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Derry Journal",
+   "lien": "https://www.derryjournal.com/news/crime-courts/derry-republican-memorial-vandalised-in-graffiti-attack-9502763",
+   "autres_liens": [
+    {
+     "media": "Derry Now",
+     "lien": "https://www.derrynow.com/news/crime-courts/derry-republican-memorial-vandalised-in-graffiti-attack-9502763"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Zaporijjia : Bateaux historiques détruits au musée de la navigation de Khortytsia",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Khortytsia, Ukraine",
+   "lat": 47.8333,
+   "lng": 35.1333,
+   "resume": "Une attaque russe a touché et détruit des bateaux historiques ainsi que le musée de la navigation sur l'île de Khortytsia. Les frappes ont menacé et endommagé ces pièces patrimoniales.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Інтент",
+   "lien": "https://intent.press/en/news/culture/2026/russian-troops-destroyed-historic-boats-at-the-maritime-museum-on-khortytsia/",
+   "autres_liens": [
+    {
+     "media": "Українські Національні Новини (УНН)",
+     "lien": "https://unn.ua/en/news/russian-attack-destroyed-the-museum-of-shipping-on-khortytsia-details"
+    },
+    {
+     "media": "UkrMedia News",
+     "lien": "https://ukrmedia.news/en/viyna/russia-strikes-shipping-museum-khortytsia/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Fitchburg : Église historique détruite par un incendie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Fitchburg, États-Unis",
+   "lat": 42.5834,
+   "lng": -71.8022,
+   "resume": "Un incendie a totalement détruit une église historique classée à Fitchburg, laissant la congrégation dévastée. Une première célébration religieuse a pu se tenir par la suite.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The Times",
+   "lien": "https://www.thetimes.com/uk/scotland/article/congregation-devastated-after-fire-destroys-historic-listed-church-527wl3b73",
+   "autres_liens": [
+    {
+     "media": "CBS News",
+     "lien": "https://www.cbsnews.com/boston/news/church-fire-fitchburg-massachusetts/"
+    },
+    {
+     "media": "CBS News",
+     "lien": "https://www.cbsnews.com/boston/video/congregation-holds-first-service-since-historic-fitchburg-church-was-destroyed-by-fire/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Cisjordanie : église ciblée et statues de saints vandalisées",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Cisjordanie",
+   "lat": null,
+   "lng": null,
+   "resume": "Une église a été prise pour cible et des statues de saints ont été dégradées lors de violences menées par des colons israéliens en Cisjordanie. L'article détaille ces actes de vandalisme ciblant des lieux de culte.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Palestine Chronicle",
+   "lien": "https://www.palestinechronicle.com/saints-defaced-church-targeted-in-israeli-settler-rampage-across-west-bank/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Zaporijjia : destruction du Musée maritime de Khortytsia",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Khortytsia, Ukraine",
+   "lat": 47.8542,
+   "lng": 35.0886,
+   "resume": "Le Musée maritime de la réserve nationale de Khortytsia a été détruit à la suite d'une attaque de drones. Ce musée abritait une collection unique d'embarcations anciennes et d'objets patrimoniaux introuvables ailleurs.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "LIGA.net",
+   "lien": "https://news.liga.net/en/war/news/russia-destroyed-the-maritime-museum-on-khortytsia-which-housed-a-unique-collection-of-boats",
+   "autres_liens": [
+    {
+     "media": "Ukranews",
+     "lien": "https://ukranews.com/en/news/1193854-the-russians-destroyed-the-maritime-museum-on-khortytsia-which-housed-unique-artifacts-found"
+    },
+    {
+     "media": "UA.NEWS",
+     "lien": "https://ua.news/en/war-vs-rf/rf-znishchila-dronami-muzei-sudnoplavstva-natszapovidnika-khortitsia"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Sviatohirsk - Incendie de l'église de la Laure par une frappe",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Sviatohirsk, Ukraine",
+   "lat": 49.0333,
+   "lng": 37.5667,
+   "resume": "Une frappe de drone russe a complètement détruit par le feu une église de la Laure de Sviatohirsk, située dans la région de Donetsk. Cet édifice religieux appartenait au patriarcat de Moscou.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Цензор.НЕТ",
+   "lien": "https://censor.net/en/news/4038425/church-at-sviatohirsk-lavra-in-donetsk-region-was-completely-burnt-down-following-strike-by-russian",
+   "autres_liens": [
+    {
+     "media": "Euromaidan Press",
+     "lien": "https://euromaidanpress.com/2026/12/13/russian-drone-strike-burns-a-sviatohirsk-monastery-church-belonging-to-moscows-patriarchate-near-a-town-russia-claimed-but-never-captured/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Ukraine - Création d'une commission d'enquête sur les crimes culturels",
+   "cat": "reaction",
+   "impact": 1,
+   "lieu": "Kiev, Ukraine",
+   "lat": 50.4501,
+   "lng": 30.5234,
+   "resume": "La Rada suprême d'Ukraine a décidé de créer une commission d'enquête temporaire pour documenter les crimes commis contre la culture ukrainienne et les médias, incluant notamment le pillage de musées.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Судово-юридична газета",
+   "lien": "https://sud.ua/en/news/ukraine/380243-rozhrabuvannia-muzeiv-deportatsiia-ditei-i-vbyvstva-zhurnalistiv-rada-stvoryt-tsk-shchodo-zlochyniv-rf-proty-ukrainskoi-kultury-ta-media",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Zaporijjia - Destruction du musée de l'île de Khortytsia",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Zaporijjia, Ukraine",
+   "lat": 47.8388,
+   "lng": 35.1396,
+   "resume": "Une attaque russe a détruit le musée de l'île de Khortytsia à Zaporijjia. Ce bâtiment abritait des navires historiques et centenaires.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "The New Voice of Ukraine",
+   "lien": "https://english.nv.ua/nation/russia-destroys-khortytsia-island-navigation-museum-housing-centuries-old-ships-in-zaporizhzhya-50667676.html",
+   "autres_liens": [
+    {
+     "media": "Українська правда",
+     "lien": "https://www.pravda.com.ua/eng/news/2026/12/13/8067550/"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-13",
+   "date_incertaine": false,
+   "titre": "Écosse - Destruction d'une église historique par un incendie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Écosse, Royaume-Uni",
+   "lat": null,
+   "lng": null,
+   "resume": "Une église écossisée richement ornée a été détruite par un violent incendie, provoquant la désolation. L'article ne précise pas la ville exacte de l'édifice.",
+   "incomplet": true,
+   "src": "B",
+   "info": "2",
+   "media": "BBC",
+   "lien": "https://www.bbc.co.uk/news/videos/ck9d7wy6eq23o",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-11",
+   "date_incertaine": false,
+   "titre": "Rancho Cordova - Incendie de l'ancienne gare Southern Pacific",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Rancho Cordova, États-Unis",
+   "lat": 38.5891,
+   "lng": -121.3027,
+   "resume": "Un incendie a ravagé la gare historique de Southern Pacific située à Rancho Cordova, en Californie. Ce bâtiment patrimonial a subi d'importants dégâts.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Limapagi",
+   "lien": "https://www.limapagi.id/en/fire-destroys-southern-pacific-depot",
+   "autres_liens": [
+    {
+     "media": "Public Safety News",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaENCOUV3eGprVENfZ0V2OWVqZVp2NmhTbDlNaXdENlpjckRZVEloVXlrd283TEVzcmI3OTRjY2R1dEVNTWx0bzU0QnJaY2l4eDYyb29BSVdiNTBiMEowbTN3QWstZkVHbjhKTE9OcVNwOXg2dWtFVFU0Mkc4aVJUWG9FdjZuY3N5bDZTS0w2Z2s1MjJUQXJkR2VITjhVX0pnMjV3?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-14",
    "statut": "à vérifier"
   }
  ]
