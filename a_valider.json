@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-14",
+ "mise_a_jour": "2026-12-15",
  "propositions": [
   {
    "date": "2026-11-27",
@@ -4540,6 +4540,354 @@
     }
    ],
    "ajoute_le": "2026-12-14",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Zaporijjia, destruction du musée maritime et des bateaux cosaques par une frappe de drone",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Zaporijjia, Ukraine",
+   "lat": 47.8388,
+   "lng": 35.1396,
+   "resume": "Une double frappe de drone russe a provoqué l'incendie et la destruction du musée maritime de Zaporijjia ainsi que de ses bateaux cosaques irremplaçables. L'attaque a lourdement touché ce site culturel et historique.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Kyiv Post",
+   "lien": "https://www.kyivpost.com/post/92921",
+   "autres_liens": [
+    {
+     "media": "pragmatika.media",
+     "lien": "https://pragmatika.media/fr/news/na-khortytsi-vnaslidok-rosijskoi-ataky-znyshchyly-muzej-sudnoplavstva/"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Weslaco et Edinburg, incendies de mosquées et enquête du FBI",
+   "cat": "sinistre",
+   "impact": 2,
+   "lieu": "Sud du Texas, États-Unis",
+   "lat": 26.1595,
+   "lng": 97.9908,
+   "resume": "Le FBI recherche le propriétaire d'une camionnette aperçue près des lieux de deux incendies de mosquées dans le sud du Texas, à Weslaco et Edinburg. Les investigations se poursuivent pour déterminer l'origine de ces sinistres touchant des lieux de culte.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "San Antonio Express-News",
+   "lien": "https://www.expressnews.com/news/article/south-texas-mosque-fires-22580813.php",
+   "autres_liens": [
+    {
+     "media": "Nacionale",
+     "lien": "https://www.nacionale.com/en/articles/texas-mosque-fires-fbi-pickup-truck-weslaco-edinburg-what-we-know"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Fredericton, démolition d'un bâtiment historique ravagé par un incendie criminel",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Fredericton, Canada",
+   "lat": 45.9636,
+   "lng": -66.6431,
+   "resume": "Un bâtiment historique de Fredericton a finalement été démoli plusieurs années après avoir été endommagé par un incendie criminel. La structure, devenue irrécupérable, a été abattue.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "CTV News",
+   "lien": "https://www.ctvnews.ca/atlantic/new-brunswick/article/historic-fredericton-building-demolished-years-after-arson/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Écosse, destruction d'une église historique par un incendie avant Noël",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Écosse, Royaume-Uni",
+   "lat": 56.4907,
+   "lng": -4.2026,
+   "resume": "Un incendie a totalement détruit une église historique en Écosse à quelques jours de Noël, plongeant la congrégation dans la désolation. Le lieu de culte patrimonial a subi des dégâts irréparables.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "www.christiantoday.com",
+   "lien": "https://www.christiantoday.com/news/congregation-absolutely-devastated-as-fire-destroys-historic-scottish-church-just-days-before-christmas",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Angleterre : une église médiévale ravagée par un incendie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Angleterre",
+   "lat": null,
+   "lng": null,
+   "resume": "Une église médiévale en Angleterre a été ravagée par les flammes. L'article ne précise pas la localisation exacte du bâtiment.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Boulevard Voltaire",
+   "lien": "https://www.bvoltaire.fr/angleterre-une-eglise-medievale-ravagee-par-les-flammes/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Iran : 149 sites historiques touchés par des bombardements",
+   "cat": "bilan",
+   "impact": 3,
+   "lieu": "Iran",
+   "lat": null,
+   "lng": null,
+   "resume": "Un bilan rapporte que 149 sites historiques iraniens ont été touchés par des bombardements menés par les États-Unis et Israël. Les détails précis de chaque site endommagé ne sont pas fournis dans ce résumé.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "The News Line",
+   "lien": "https://wrp.org.uk/features/149-iranian-historic-sites-hit-by-us-israeli-bombing/",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Ukraine : une église de monastère touchée par une frappe de drone russe",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Ukraine",
+   "lat": null,
+   "lng": null,
+   "resume": "Une église appartenant à un monastère en Ukraine a été incendiée à la suite d'une frappe de drone russe. L'emplacement exact du monastère n'est pas spécifié.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Christian Post",
+   "lien": "https://www.christianpost.com/news/russian-drone-strike-burns-monastery-church-in-ukraine-report.html",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-15",
+   "date_incertaine": false,
+   "titre": "Elora : démolition approuvée pour une dépendance historique",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Elora, Canada",
+   "lat": 43.6833,
+   "lng": -80.4333,
+   "resume": "La démolition d'une dépendance historique a été approuvée dans la localité d'Elora. Cette décision autorise la destruction du bâtiment patrimonial.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "EloraFergusToday.com",
+   "lien": "https://www.elorafergustoday.com/local-news/demolition-approved-for-historic-outhouse-in-elora-13131200",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Zaporijjia : le Musée de la navigation de Khortytsia détruit par une attaque russe",
+   "cat": "frappe",
+   "impact": 4,
+   "lieu": "Zaporijjia, Ukraine",
+   "lat": 47.8388,
+   "lng": 35.1396,
+   "resume": "Le Musée de la navigation situé sur l'île de Khortytsia à Zaporijjia a été détruit à la suite d'une attaque russe. Des responsables ukrainiens ont réagi à cette destruction en dénonçant une frappe visant la mémoire du pays.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Odessa Journal",
+   "lien": "https://odessa-journal.com/khortytsias-museum-of-navigation-destroyed-by-russian-strikes",
+   "autres_liens": [
+    {
+     "media": "uatv.ua",
+     "lien": "https://uatv.ua/en/they-cannot-break-us-on-the-battlefield-so-they-strike-at-our-memory-budanov-reacts-to-russia-s-destruction-of-the-khortytsia-museum/"
+    },
+    {
+     "media": "pragmatika.media",
+     "lien": "https://pragmatika.media/en/news/na-khortytsi-vnaslidok-rosijskoi-ataky-znyshchyly-muzej-sudnoplavstva/"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": true,
+   "titre": "Ukraine : musée maritime détruit à cause de drones russes",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Ukraine",
+   "lat": null,
+   "lng": null,
+   "resume": "Des drones russes ont détruit un musée maritime ukrainien, anéantissant des navires rares du XVIIIe siècle ainsi que des bateaux centenaires récupérés dans le fleuve Dniepr. L'événement a été rapporté par des sources médiatiques.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "The New Voice of Ukraine",
+   "lien": "https://english.nv.ua/nation/russian-drone-strikes-reduce-ukrainian-maritime-museum-to-ashes-50667841.html",
+   "autres_liens": [
+    {
+     "media": "Marine Insight",
+     "lien": "https://www.marineinsight.com/russian-drones-destroy-khortytsia-navigation-museum-ukraine-museum-dnipro-boats/"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-12",
+   "date_incertaine": false,
+   "titre": "Ranchi, Inde : statue de Kailashpati Mishra vandalisée",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Ranchi, Inde",
+   "lat": 23.3441,
+   "lng": 85.3096,
+   "resume": "La statue de l'ancien gouverneur Kailashpati Mishra a été vandalisée à Ranchi, déclenchant de vives protestations de la part du parti BJP et une polémique politique.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "ThePrint",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMElOeDRwTC1JUUhvQ05FS1l3TUlmRXl1VUYwSFF6eEhWRUpJV1NLVkV4WkxsbEgxZHpxRmFJQmpJXy1DdWhwTmtnTllsR0Y1Y0RScU9tbkxYaUVUTXAzWGMxd2lyMkVGbnBpbkRZWVJRT2NWWlI3TzZ3X1gzdWNhRThKVTZ1dl9tUUlKWkEycHFCV2FKSGRfUnNIUVN3SGtDZDJ1eUo5RS1rd9IBrwFBVV95cUxPZklZLVlpU1c5VGF5NXBoRm1mTElzUHdfaFhBRThVczBfZWYweVhVdnd6NGRjdE80ZTFKcndQbU1OZTQ5dlZvdGxBbWMyNlRLZkdPWFVjZlI5ZnFTSDlSVkx3MmZNUFplMzdrSTJLUFVoU25TcEF5ZTdMOUJ0alhKbGhPQzFIRk94ZWIxZTI3Q2ZYMEp2RkxqdHVUcUFrT2ZacUlXeFhZTjFxd3RoWWhB?oc=5",
+   "autres_liens": [
+    {
+     "media": "The New Indian Express",
+     "lien": "https://www.newindianexpress.com/india/2026/Dec/12/statue-of-former-governor-kailashpati-mishra-vandalised-in-ranchi-sparks-political-row"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": true,
+   "titre": "Texas, États-Unis : incendie de deux mosquées",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Deux mosquées situées au Texas ont été touchées par des incendies criminels présumés. Le FBI recherche activement le propriétaire d'un camion potentiellement lié à cette affaire dans le cadre de son enquête.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Limapagi",
+   "lien": "https://www.limapagi.id/en/fbi-texas-mosque-fire-investigation",
+   "autres_liens": [
+    {
+     "media": "Demokratis.co.id",
+     "lien": "https://demokratis.co.id/en/fbi-texas-mosque-fire-investigation"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": true,
+   "titre": "Écosse : une église historique détruite par un incendie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Écosse",
+   "lat": null,
+   "lng": null,
+   "resume": "Une église historique écossaise a été entièrement détruite par un violent incendie. Les détails sur les causes exactes et l'étendue des dégâts matériels sur le bâtiment ont été relayés par les médias chrétiens locaux.",
+   "incomplet": true,
+   "src": "C",
+   "info": "2",
+   "media": "Premier Christian News",
+   "lien": "https://premierchristian.news/en/news/article/historic-scottish-church-destroyed-by-fire",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Incendies de mosquées au Texas",
+   "cat": "demolition",
+   "impact": 2,
+   "lieu": "Texas, États-Unis",
+   "lat": null,
+   "lng": null,
+   "resume": "Le FBI recherche le propriétaire d'un camion en lien avec des incendies ayant touché des mosquées au Texas. Les autorités enquêtent sur ces actes de vandalisme et destructions par le feu.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Peradaban.id",
+   "lien": "https://peradaban.id/en/texas-mosque-fires-fbi-investigation",
+   "autres_liens": [
+    {
+     "media": "BeritaJejaring.co.id",
+     "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zMmxkb1VMVXBCUmV4VWd4XzJHRVV2QVJmZU9qZUc0eV9GRTlFaUt5ZjMySjhpTTV1blZTd1lOdGZSXzlFRUFjZjRLa3JsaUk4RHhyd0gtSWE4aTdya2tkMzJNTXJfVF8tY3l4bUZ3b1RPOGV1QVE?oc=5"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Incendie de l'église historique de Cockenzie",
+   "cat": "sinistre",
+   "impact": 3,
+   "lieu": "Cockenzie, Royaume-Uni",
+   "lat": 55.9592,
+   "lng": -2.9554,
+   "resume": "Un incendie a totalement détruit le bâtiment historique de l'église de Cockenzie sous les yeux de la congrégation. Une fermeture de route a été mise en place suite à ce sinistre.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "East Lothian Courier",
+   "lien": "https://www.eastlothiancourier.com/news/26817490.cockenzie-church-fire-leaves-congregation-heartbroken/",
+   "autres_liens": [
+    {
+     "media": "Midlothian View",
+     "lien": "https://midlothianview.com/news/road-closure-in-place-after-fire-destroys-historic-east-lothian-church"
+    }
+   ],
+   "ajoute_le": "2026-12-15",
+   "statut": "à vérifier"
+  },
+  {
+   "date": "2026-12-14",
+   "date_incertaine": false,
+   "titre": "Destruction d'un musée de bateaux historiques en Ukraine",
+   "cat": "frappe",
+   "impact": 3,
+   "lieu": "Ukraine",
+   "lat": null,
+   "lng": null,
+   "resume": "Des frappes russes ont détruit un musée ukrainien qui abritait une collection unique de bateaux historiques. L'attaque a causé d'importants dégâts à ce patrimoine culturel.",
+   "incomplet": false,
+   "src": "C",
+   "info": "2",
+   "media": "Hromadske",
+   "lien": "https://hromadske.ua/en/war/275940-russian-strikes-destroy-ukrainian-museum-housing-unique-collection-of-historic-boats",
+   "autres_liens": [],
+   "ajoute_le": "2026-12-15",
    "statut": "à vérifier"
   }
  ]
